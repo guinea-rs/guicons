@@ -20,7 +20,7 @@ guicons-macros = { path = "../guicons-macros", version = "0.18.0", optional = tr
 slint = { version = "1.15.1", optional = true }
 image = { version = "0.25", optional = true, default-features = false, features = ["png"] }
 iced = { version = "0.14", optional = true, features = ["svg", "image"] }
-windows-reactor = { git = "https://github.com/microsoft/windows-rs.git", rev = "bba0bd33e5e89bcd21ff896cf936fa13de7a3896", optional = true }
+windows-reactor = { version = "0.101.0", git = "https://github.com/microsoft/windows-rs.git", rev = "cdb96e7fe28ed59414ae756b7f5bd627a6d6f189", optional = true }
 egui = { version = "0.36", optional = true, default-features = false }
 
 [[example]]
